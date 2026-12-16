@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" prefHeight="350.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ShoesCard">
+   <children>
+      <HBox prefHeight="350.0" prefWidth="900.0">
+         <children>
+            <ImageView fx:id="imageCard" fitHeight="259.0" fitWidth="269.0" pickOnBounds="true" preserveRatio="true">
+               <HBox.margin>
+                  <Insets top="45.0" />
+               </HBox.margin>
+            </ImageView>
+            <VBox prefHeight="350.0" prefWidth="438.0" spacing="10.0">
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+               <children>
+                  <Label fx:id="manufNameLabel" text="Производство | Наименнование" wrapText="true">
+                     <font>
+                        <Font name="Calibri" size="18.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="50.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label fx:id="categoryLabel" text="Категория">
+                     <font>
+                        <Font name="Calibri" size="18.0" />
+                     </font>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label fx:id="countLabel" text="Количество">
+                     <font>
+                        <Font name="Calibri" size="18.0" />
+                     </font>
+                  </Label>
+                  <Label fx:id="compositionLabel" text="Состав" wrapText="true">
+                     <font>
+                        <Font name="Calibri" size="18.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <Label fx:id="priceLabel" text="Цена" wrapText="true">
+               <HBox.margin>
+                  <Insets left="30.0" top="140.0" />
+               </HBox.margin>
+               <font>
+                  <Font name="Calibri" size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>
